@@ -15,14 +15,14 @@ import static org.junit.Assert.*;
 import java.util.List;
 
 @Order(2)
-public class R2 {
+public class LookupAccessTest {
     static ChannelManager channelManager; 
     static int port = 1099;
     @BeforeAll
     public static void init() throws InterruptedException {
         // Code to run once before all tests
         Thread.sleep(500);
-        System.out.println("Starting R2 tests...");
+        System.out.println("Starting LookupAccessTest tests...");
         channelManager = new ChannelManager("localhost", port);
     }
     @BeforeEach

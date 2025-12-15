@@ -14,7 +14,7 @@ import java.util.Queue;
 
 import static org.junit.Assert.*;
 
-public class R10 {
+public class DuplicateMessageTest {
     static ChannelManager channelManager;
     static int port = 1099;
     @BeforeAll

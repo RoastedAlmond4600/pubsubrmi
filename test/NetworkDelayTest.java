@@ -11,7 +11,7 @@ import interfaces.*;
 
 import static org.junit.Assert.*;
 
-public class R7 {
+public class NetworkDelayTest {
     static ChannelManager channelManager;
     static int port = 1099;
 
@@ -19,7 +19,7 @@ public class R7 {
     public static void init() throws InterruptedException {
         // Code to run once before all tests
         Thread.sleep(500);
-        System.out.println("Starting R7 tests...");
+        System.out.println("Starting NetworkDelayTest tests...");
         channelManager = new ChannelManager("localhost", port);
     }
 

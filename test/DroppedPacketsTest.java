@@ -13,14 +13,14 @@ import java.util.Queue;
 
 import static org.junit.Assert.*;
 
-public class R8 {
+public class DroppedPacketsTest {
     static ChannelManager channelManager;
     static int port = 1099;
     @BeforeAll
     public static void init() throws InterruptedException {
         // Code to run once before all tests
         Thread.sleep(500);
-        System.out.println("Starting R8 tests...");
+        System.out.println("Starting DroppedPacketsTest tests...");
         channelManager = new ChannelManager("localhost", port);
     }
     @BeforeEach

@@ -16,13 +16,13 @@ import java.rmi.RemoteException;
 import static org.junit.Assert.*;
 
 // @Order(1)
-public class R1 {
+public class PubSubTest {
     static ChannelManager channelManager; 
     static int port = 1099;
     @BeforeAll
     public static void init() {
         // Code to run once before all tests
-        System.out.println("Starting R1 tests...");
+        System.out.println("Starting PubSubTest tests...");
         channelManager = new ChannelManager("localhost", port);
     }
     @BeforeEach
